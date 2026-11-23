@@ -1,0 +1,16 @@
+{
+    "name": "iqyrily/smtp-bridge",
+    "description": "Lightweight standalone PHP HTTP-to-SMTP mail relay microservice with sync/async callback support and zero dependencies.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.2",
+        "ext-json": "*",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "files": [
+            "public/SmtpClient.php"
+        ]
+    }
+}
